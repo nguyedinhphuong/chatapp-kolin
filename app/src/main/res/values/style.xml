@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.ChatApp.FullScreen" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Ẩn status bar -->
+        <item name="android:windowFullscreen">true</item>
+
+        <!-- Ẩn ActionBar -->
+        <item name="android:windowNoTitle">true</item>
+
+        <!-- Cho phép layout nằm dưới status bar -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+
+        <!-- Trong suốt thanh trạng thái -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+</resources>

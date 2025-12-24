@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internal storage -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+    <files-path
+        name="images"
+        path="images/" />
+
+    <files-path
+        name="thumbnails"
+        path="thumbnails/" />
+
+    <files-path
+        name="files"
+        path="files/" />
+
+    <!-- Cache directory -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- External storage -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <external-cache-path
+        name="external_cache"
+        path="." />
+</paths>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent">#FF4081</color>
+    <color name="gray">#757575</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="background">#F5F5F5</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#F2B705</color>
+    <color name="message_sent_bg">#2196F3</color>
+    <color name="message_received_bg">#E0E0E0</color>
+    <color name="image_placeholder">#BDBDBD</color>
+    <color name="file_bg">#F5F5F5</color>
+    <color name="typing_color">#4CAF50</color>
+    <color name="unread_badge">#F44336</color>
+
+
+
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_dark">#424242</color>
+
+
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="online">#4CAF50</color>
+    <color name="offline">#9E9E9E</color>
+    <color name="typing">#2196F3</color>
+    <color name="tab_icon_color">#757575</color>
+    <!-- Message Colors -->
+    <color name="message_sent">#E3F2FD</color>
+    <color name="message_received">#F5F5F5</color>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chat App</string>
+    <string name="app_logo">App Logo</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="calendar">Calendar</string>
+
+    <!-- Common -->
+    <string name="cancel">Hủy</string>
+    <string name="ok">OK</string>
+    <string name="save">Lưu</string>
+    <string name="delete">Xóa</string>
+    <string name="send">Gửi</string>
+
+    <!-- Auth -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="email">Email</string>
+    <string name="password">Mật khẩu</string>
+    <string name="username">Tên người dùng</string>
+
+    <!-- Navigation -->
+    <string name="newsfeed">Newsfeed</string>
+    <string name="friends">Bạn bè</string>
+    <string name="my_posts">Của tôi</string>
+    <string name="profile">Profile</string>
+
+    <!-- Posts -->
+    <string name="create_post">Đăng tin bán sách</string>
+    <string name="edit_post">Chỉnh sửa bài viết</string>
+    <string name="post_detail">Chi tiết bài viết</string>
+    <string name="title">Tiêu đề</string>
+    <string name="price">Giá</string>
+    <string name="description">Mô tả</string>
+    <string name="category">Danh mục</string>
+    <string name="condition">Tình trạng</string>
+    <string name="sold">Đã bán</string>
+    <string name="available">Đang bán</string>
+
+    <!-- Friends -->
+    <string name="search_by_email">Tìm kiếm bằng email</string>
+    <string name="add_friend">Thêm bạn</string>
+    <string name="accept">Chấp nhận</string>
+    <string name="reject">Từ chối</string>
+    <string name="unfriend">Hủy kết bạn</string>
+    <string name="friend_requests">Lời mời kết bạn</string>
+
+    <!-- Actions -->
+    <string name="like">Thích</string>
+    <string name="comment">Bình luận</string>
+    <string name="chat">Nhắn tin</string>
+    <string name="share">Chia sẻ</string>
+
+    <!-- Categories -->
+    <string-array name="categories">
+        <item>Công nghệ</item>
+        <item>Văn học</item>
+        <item>Kinh tế</item>
+        <item>Khoa học</item>
+        <item>Nghệ thuật</item>
+        <item>Ngoại ngữ</item>
+        <item>Thiếu nhi</item>
+        <item>Khác</item>
+    </string-array>
+
+    <!-- Conditions -->
+    <string-array name="conditions">
+        <item>Mới</item>
+        <item>Như mới</item>
+        <item>Cũ</item>
+    </string-array>
+</resources>
